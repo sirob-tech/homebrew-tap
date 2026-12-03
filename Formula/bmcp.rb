@@ -5,21 +5,21 @@
 class Bmcp < Formula
   desc "BORIS MCP to CLI converter"
   homepage "https://github.com/sirob-tech/boris-mcp-cli"
-  version "0.15.0"
+  version "0.16.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sirob-tech/boris-mcp-cli/releases/download/v0.15.0/bmcp-darwin-amd64.tar.gz"
-      sha256 "80ab5740b71c12e81171866ea903a5496a36c1907434c90e315d76c920e6611a"
+      url "https://github.com/sirob-tech/boris-mcp-cli/releases/download/v0.16.0/bmcp-darwin-amd64.tar.gz"
+      sha256 "9edd48e164c0c43407238f806abce828be88ee8d0d2711c3c5d6f9e9c6afd859"
 
       define_method(:install) do
         bin.install "bmcp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sirob-tech/boris-mcp-cli/releases/download/v0.15.0/bmcp-darwin-arm64.tar.gz"
-      sha256 "f1a8b4bd2142e4b321febcb4c09417d2a79b6431339daf539a13713cf50177f1"
+      url "https://github.com/sirob-tech/boris-mcp-cli/releases/download/v0.16.0/bmcp-darwin-arm64.tar.gz"
+      sha256 "340fe84cd64e11fb1ce77435b6e104a77366abb163f46779f0271b3f45e2f853"
 
       define_method(:install) do
         bin.install "bmcp"
@@ -29,15 +29,15 @@ class Bmcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sirob-tech/boris-mcp-cli/releases/download/v0.15.0/bmcp-linux-amd64.tar.gz"
-      sha256 "b31a3a5e5d6f8657e8c469027e72fef732c498aa7ad42042c40523919533242f"
+      url "https://github.com/sirob-tech/boris-mcp-cli/releases/download/v0.16.0/bmcp-linux-amd64.tar.gz"
+      sha256 "7cd2cb02f0710d9743128eac981508b8edc005763e4ac1e67af74edeb640dae4"
       define_method(:install) do
         bin.install "bmcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sirob-tech/boris-mcp-cli/releases/download/v0.15.0/bmcp-linux-arm64.tar.gz"
-      sha256 "158e9e5d766d581a38ef7bc47d4e9080eee2966bd635ef28cb337009cc550bf3"
+      url "https://github.com/sirob-tech/boris-mcp-cli/releases/download/v0.16.0/bmcp-linux-arm64.tar.gz"
+      sha256 "99fea39b6830eb9a1e0ac378cd671964b3243ed03f2b62a1b0c2c88208696182"
       define_method(:install) do
         bin.install "bmcp"
       end
